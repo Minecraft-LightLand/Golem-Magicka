@@ -73,6 +73,7 @@ public class GolemMagicka {
 		var helper = event.getExistingFileHelper();
 		var server = event.includeServer();
 		gen.addProvider(server, new GMConfigGen(gen));
+		gen.addProvider(server, new GMGLMGen(output, MODID));
 	}
 
 

@@ -202,7 +202,7 @@ dependencies {
     implementation fg.deobf("dev.xkmc.l2serial:l2serial:1.2.2")
     implementation fg.deobf("dev.xkmc.l2screentracker:l2screentracker:0.1.4")
     implementation fg.deobf("dev.xkmc.l2tabs:l2tabs:0.3.3")
-    implementation fg.deobf("dev.xkmc.l2itemselector:l2itemselector:0.1.9")
+    implementation fg.deobf("dev.xkmc.l2itemselector:l2itemselector:0.2.2")
     implementation fg.deobf("dev.xkmc.l2damagetracker:l2damagetracker:0.3.7")
     implementation fg.deobf("dev.xkmc.modulargolems:modulargolems:${modulargolems_version}-slim")
     implementation fg.deobf("dev.xkmc.l2modularblock:l2modularblock:1.1.0")
@@ -234,7 +234,6 @@ dependencies {
     implementation fg.deobf("curse.maven:irons-spells-n-spellbooks-855414:7907340")
     compileOnly fg.deobf("curse.maven:ars-nouveau-401955:4751471")
     implementation fg.deobf("curse.maven:touhou-little-maid-355044:7894263")
-    runtimeOnly fg.deobf("curse.maven:powerful-dummy-1276893:7638171")
 
     runtimeOnly fg.deobf("curse.maven:l2-complements-758349:7606338")
     runtimeOnly fg.deobf("curse.maven:l2hostility-909207:7815389")
@@ -244,7 +243,15 @@ dependencies {
     runtimeOnly fg.deobf("curse.maven:the-twilight-forest-227639:5468648")
     runtimeOnly fg.deobf("curse.maven:lionfish-api-1001614:5922047")
     runtimeOnly fg.deobf("curse.maven:lendercataclysm-551586:6906993")
-    runtimeOnly fg.deobf("curse.maven:legendary-monsters-944035:6776766")
+    runtimeOnly fg.deobf("curse.maven:legendary-monsters-944035:9301655")
+
+    runtimeOnly fg.deobf("curse.maven:spark-361579:4738952")
+    runtimeOnly fg.deobf("curse.maven:powerful-dummy-1276893:8876874")
+    runtimeOnly fg.deobf("curse.maven:multisummon-1033150:5668761")
+    runtimeOnly fg.deobf("curse.maven:embeddium-908741:5681725")
+    runtimeOnly fg.deobf("curse.maven:ixeris-1285307:8939527")
+    runtimeOnly fg.deobf("curse.maven:config-menus-forge-544048:4672356")
+    runtimeOnly fg.deobf("curse.maven:catalogue-459701:4766090")
 }
 
 tasks.register('publishCurseForge', TaskPublishCurseForge) {

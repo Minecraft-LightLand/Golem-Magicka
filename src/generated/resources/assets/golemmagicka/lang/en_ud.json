@@ -10,8 +10,14 @@
   "modifier.golemmagicka.mana_mending": "buıpuǝW ɐuɐW",
   "modifier.golemmagicka.mana_mending.desc": "ǝbɐʇuǝɔɹǝd ɐuɐɯ uɐɥʇ ɹǝʍoן sı ǝbɐʇuǝɔɹǝd ɥʇןɐǝɥ uǝɥʍ ɟןǝsʇı ɹıɐdǝɹ oʇ uǝbǝɹ ɐuɐɯ ǝs∩",
   "modifier.golemmagicka.mana_regen": "uǝbǝᴚ ɐuɐW",
-  "modifier.golemmagicka.pyrium_attack": "ʞɔɐʇʇⱯ ɯnıɹʎԀ",
-  "modifier.golemmagicka.pyrium_attack.desc": "ʞɔɐʇʇⱯ ɯnıɹʎԀ",
-  "modifier.golemmagicka.pyrium_jump": "dɯnſ ɯnıɹʎԀ",
-  "modifier.golemmagicka.pyrium_jump.desc": "dɯnſ ɯnıɹʎԀ"
+  "modifier.golemmagicka.pyrium_block": "ʞɔoןᗺ ɯnıɹʎԀ",
+  "modifier.golemmagicka.pyrium_block.desc": "pǝʞɔɐʇʇɐ uǝɥʍ ǝbɐɯɐp ʞɔoןq oʇ ǝɔuɐɥƆ",
+  "modifier.golemmagicka.pyrium_dagger_swarm": "ɯɹɐʍS ɹǝbbɐᗡ ɯnıɹʎԀ",
+  "modifier.golemmagicka.pyrium_dagger_swarm.desc": "ʎɐןǝp ʇɹoɥs ɐ ɹǝʇɟɐ ʇǝbɹɐʇ ǝɥʇ pɹɐʍoʇ ɥɔunɐן ʇɐɥʇ sɹǝbbɐp ʎɹǝıɟ %s uoɯɯnS",
+  "modifier.golemmagicka.pyrium_dagger_zone": "ǝuoZ ɹǝbbɐᗡ ɯnıɹʎԀ",
+  "modifier.golemmagicka.pyrium_dagger_zone.desc": "ǝuoz buıɥɔɹoɔs ɐ sǝʌɐǝן puɐ ʎɐןǝp ʇɹoɥs ɐ ɹǝʇɟɐ uıɥʇıʍ sʇǝbɹɐʇ sǝbɐɯɐp ʇɐɥʇ pןǝıɟ ɹǝbbɐp ɐ ɯɹoɟ ʎǝɥʇ buıpuɐן uo ؛ʇǝbɹɐʇ ǝɥʇ pɹɐʍoʇ sɹǝbbɐp ʎɹǝıɟ %s ןɹnH",
+  "modifier.golemmagicka.pyrium_fireball": "ןןɐqǝɹıℲ ɯnıɹʎԀ",
+  "modifier.golemmagicka.pyrium_fireball.desc": "ǝbɐɯɐp ʞɔɐʇʇɐ ɥʇıʍ sǝןɐɔs ʇןɐǝp ǝbɐɯɐp sʇı ؛%s ɟo snıpɐɹ uoısoןdxǝ uɐ ɥʇıʍ ןןɐqǝɹıɟ pǝbɹɐɥɔ ɐ sǝɹıɟ ʇı 'ɥʇןɐǝɥ xɐɯ ɟo %s ʍoןǝq uǝɥM ˙ɹǝʍod ןןǝds ɥʇıʍ ǝןɐɔs snıpɐɹ uoısoןdxǝ puɐ ʇןɐǝp ǝbɐɯɐp ؛ʇǝbɹɐʇ ǝɥʇ ʇɐ ןןɐqǝɹıɟ ɐ ɥɔunɐꞀ",
+  "modifier.golemmagicka.pyrium_raise_hell": "ןןǝH ǝsıɐᴚ ɯnıɹʎԀ",
+  "modifier.golemmagicka.pyrium_raise_hell.desc": "dɐǝן ɥɔɐǝ ɥʇıʍ ǝsɐǝɹɔuı ǝbuɐɹ ʞɔɐʇʇɐ puɐ ʇןɐǝp ǝbɐɯɐp ǝɥʇ ؛sdɐǝן %s oʇ dn uıɐɥɔ uɐɔ 'ɥʇןɐǝɥ xɐɯ ɟo %s ʍoןǝq uǝɥM ˙%s ʎq pǝɔnpǝɹ sı buıdɐǝן ǝןıɥʍ uǝʞɐʇ ǝbɐɯɐᗡ ˙buıpuɐן uo ǝbɐɯɐp ɐǝɹɐ buıןɐǝp 'ʞɔɐʇʇɐ buıןןɐɟ ɐ ɯɹoɟɹǝd oʇ dɐǝꞀ"
 }

@@ -103,8 +103,11 @@ public class GMConfigGen extends ConfigDataProvider {
 				.addModifier(GolemModifiers.DAMAGE_CAP.get(), 1)
 				.addModifier(GolemModifiers.FIRE_IMMUNE.get(), 1)
 				.addModifier(GMModifiers.MANA_MENDING.get(), 1)
-				.addModifier(GMModifiers.PYRIUM_JUMP.get(), 1)
-				.addModifier(GMModifiers.PYRIUM_ATTACK.get(), 1)
+				.addModifier(GMModifiers.PYRIUM_DAGGER_ZONE.get(), 1)
+				.addModifier(GMModifiers.PYRIUM_DAGGER_SWARM.get(), 1)
+				.addModifier(GMModifiers.PYRIUM_BLOCK.get(), 1)
+				.addModifier(GMModifiers.PYRIUM_RAISE_HELL.get(), 1)
+				.addModifier(GMModifiers.PYRIUM_FIREBALL.get(), 1)
 				.end()
 		);
 

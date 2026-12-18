@@ -13,12 +13,16 @@
     },
     "golemmagicka:pyrium": {
       "golemmagicka:mana_mending": 1,
-      "golemmagicka:pyrium_attack": 1,
-      "golemmagicka:pyrium_jump": 1,
+      "golemmagicka:pyrium_block": 1,
+      "golemmagicka:pyrium_dagger_swarm": 1,
+      "golemmagicka:pyrium_dagger_zone": 1,
+      "golemmagicka:pyrium_fireball": 1,
+      "golemmagicka:pyrium_raise_hell": 1,
       "modulargolems:damage_cap": 1,
       "modulargolems:fire_immune": 1
     }
   },
+  "partLimitation": {},
   "repairIngredients": {
     "golemmagicka:mithril": {
       "item": "irons_spellbooks:mithril_ingot"

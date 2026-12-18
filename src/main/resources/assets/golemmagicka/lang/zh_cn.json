@@ -7,5 +7,15 @@
 	"golemmagicka.info.invalids": "无效法术:",
 	"golemmagicka.info.mana": "法力值: %s/%s",
 	"modifier.golemmagicka.mana_mending": "法力修补",
-	"modifier.golemmagicka.mana_mending.desc": "法力值百分比高于生命值百分比时，回复的法力会优先用于修补自身"
+	"modifier.golemmagicka.mana_mending.desc": "法力值百分比高于生命值百分比时，回复的法力会优先用于修补自身",
+	"modifier.golemmagicka.pyrium_dagger_swarm": "七连烈焰飞剑",
+	"modifier.golemmagicka.pyrium_dagger_swarm.desc": "可召唤%s把烈焰飞剑，短暂延迟后向目标方向发射",
+	"modifier.golemmagicka.pyrium_dagger_zone": "三连烈焰场域飞剑",
+	"modifier.golemmagicka.pyrium_dagger_zone.desc": "可向目标方向发射%s把烈焰飞剑，落地后展开飞剑阵，短暂延迟后对处于其中的目标持续造成伤害并留下烈焰场域",
+	"modifier.golemmagicka.pyrium_block": "炽焰格挡",
+	"modifier.golemmagicka.pyrium_block.desc": "受到攻击时可格挡伤害",
+	"modifier.golemmagicka.pyrium_raise_hell": "地狱浮现",
+	"modifier.golemmagicka.pyrium_raise_hell.desc": "可起跳进行下落攻击，落地时造成范围伤害，跳跃期间受到的伤害降低%s。生命值低于上限的%s时可连续跳跃%s次，造成的伤害与攻击范围随连跳次数递增",
+	"modifier.golemmagicka.pyrium_fireball": "炽焰火球",
+	"modifier.golemmagicka.pyrium_fireball.desc": "可向目标发射火球，造成的伤害与爆炸半径随法术强度提升。生命值低于上限的%s时改为发射爆炸半径为%s格的蓄力火球，造成的伤害改为随攻击伤害提升"
 }

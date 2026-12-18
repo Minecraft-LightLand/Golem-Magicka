@@ -1,6 +1,7 @@
 {
   "ingredients": {},
   "modifiers": {},
+  "partLimitation": {},
   "repairIngredients": {},
   "stats": {
     "twilightforest:fiery": {

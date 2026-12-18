@@ -1,6 +1,7 @@
 {
   "ingredients": {},
   "modifiers": {},
+  "partLimitation": {},
   "repairIngredients": {},
   "stats": {
     "goety_revelation:apocalyptium": {

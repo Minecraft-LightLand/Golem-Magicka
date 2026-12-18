@@ -5,11 +5,15 @@ import com.tterrag.registrate.providers.ProviderType;
 import com.tterrag.registrate.util.entry.RegistryEntry;
 import com.tterrag.registrate.util.nullness.NonNullSupplier;
 import dev.xkmc.golemmagicka.content.modifier.ManaMendingModifier;
-import dev.xkmc.golemmagicka.content.modifier.PyriumAttackModifier;
-import dev.xkmc.golemmagicka.content.modifier.PyriumJumpModifier;
+import dev.xkmc.golemmagicka.content.modifier.PyriumBlockModifier;
+import dev.xkmc.golemmagicka.content.modifier.PyriumDaggerSwarmModifier;
+import dev.xkmc.golemmagicka.content.modifier.PyriumDaggerZoneModifier;
+import dev.xkmc.golemmagicka.content.modifier.PyriumFireballModifier;
+import dev.xkmc.golemmagicka.content.modifier.PyriumRaiseHellModifier;
 import dev.xkmc.golemmagicka.init.GolemMagicka;
 import dev.xkmc.l2library.base.L2Registrate;
 import dev.xkmc.modulargolems.content.item.upgrade.SimpleUpgradeItem;
+import dev.xkmc.modulargolems.content.core.StatFilterType;
 import dev.xkmc.modulargolems.content.modifier.base.AttributeGolemModifier;
 import dev.xkmc.modulargolems.content.modifier.base.GolemModifier;
 import dev.xkmc.modulargolems.init.ModularGolems;
@@ -28,8 +32,11 @@ public class GMModifiers {
 	public static final RegistryEntry<GolemModifier> MANA_REGEN;
 	public static final RegistryEntry<GolemModifier> CD_REDUCTION;
 	public static final RegistryEntry<GolemModifier> MANA_MENDING;
-	public static final RegistryEntry<GolemModifier> PYRIUM_ATTACK;
-	public static final RegistryEntry<GolemModifier> PYRIUM_JUMP;
+	public static final RegistryEntry<GolemModifier> PYRIUM_DAGGER_SWARM;
+	public static final RegistryEntry<GolemModifier> PYRIUM_DAGGER_ZONE;
+	public static final RegistryEntry<GolemModifier> PYRIUM_BLOCK;
+	public static final RegistryEntry<GolemModifier> PYRIUM_RAISE_HELL;
+	public static final RegistryEntry<GolemModifier> PYRIUM_FIREBALL;
 
 	static {
 		MANA_REGEN = reg("mana_regen", () -> new AttributeGolemModifier(4,
@@ -40,8 +47,16 @@ public class GMModifiers {
 		), null);
 		MANA_MENDING = reg("mana_mending", ManaMendingModifier::new,
 				"Use mana regen to repair itself when health percentage is lower than mana percentage");
-		PYRIUM_ATTACK = reg("pyrium_attack", PyriumAttackModifier::new, "Pyrium Attack");
-		PYRIUM_JUMP = reg("pyrium_jump", PyriumJumpModifier::new, "Pyrium Jump");
+		PYRIUM_DAGGER_SWARM = reg("pyrium_dagger_swarm", () -> new PyriumDaggerSwarmModifier(StatFilterType.ATTACK, 2),
+				"Summon %s fiery daggers that launch toward the target after a short delay");
+		PYRIUM_DAGGER_ZONE = reg("pyrium_dagger_zone", () -> new PyriumDaggerZoneModifier(StatFilterType.ATTACK, 2),
+				"Hurl %s fiery daggers toward the target; on landing they form a dagger field that damages targets within after a short delay and leaves a scorching zone");
+		PYRIUM_BLOCK = reg("pyrium_block", () -> new PyriumBlockModifier(StatFilterType.HEAD, 1),
+				"Chance to block damage when attacked");
+		PYRIUM_RAISE_HELL = reg("pyrium_raise_hell", () -> new PyriumRaiseHellModifier(StatFilterType.MOVEMENT, 1),
+				"Leap to perform a falling attack, dealing area damage on landing. Damage taken while leaping is reduced by %s. When below %s of max health, can chain up to %s leaps; the damage dealt and attack range increase with each leap");
+		PYRIUM_FIREBALL = reg("pyrium_fireball", () -> new PyriumFireballModifier(StatFilterType.ATTACK, 2),
+				"Launch a fireball at the target; damage dealt and explosion radius scale with spell power. When below %s of max health, it fires a charged fireball with an explosion radius of %s; its damage dealt scales with attack damage");
 	}
 
 	public static <T extends GolemModifier> RegistryEntry<T> reg(String id, NonNullSupplier<T> sup, @Nullable String def) {

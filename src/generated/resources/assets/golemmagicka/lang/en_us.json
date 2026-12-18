@@ -10,8 +10,14 @@
   "modifier.golemmagicka.mana_mending": "Mana Mending",
   "modifier.golemmagicka.mana_mending.desc": "Use mana regen to repair itself when health percentage is lower than mana percentage",
   "modifier.golemmagicka.mana_regen": "Mana Regen",
-  "modifier.golemmagicka.pyrium_attack": "Pyrium Attack",
-  "modifier.golemmagicka.pyrium_attack.desc": "Pyrium Attack",
-  "modifier.golemmagicka.pyrium_jump": "Pyrium Jump",
-  "modifier.golemmagicka.pyrium_jump.desc": "Pyrium Jump"
+  "modifier.golemmagicka.pyrium_block": "Pyrium Block",
+  "modifier.golemmagicka.pyrium_block.desc": "Chance to block damage when attacked",
+  "modifier.golemmagicka.pyrium_dagger_swarm": "Pyrium Dagger Swarm",
+  "modifier.golemmagicka.pyrium_dagger_swarm.desc": "Summon %s fiery daggers that launch toward the target after a short delay",
+  "modifier.golemmagicka.pyrium_dagger_zone": "Pyrium Dagger Zone",
+  "modifier.golemmagicka.pyrium_dagger_zone.desc": "Hurl %s fiery daggers toward the target; on landing they form a dagger field that damages targets within after a short delay and leaves a scorching zone",
+  "modifier.golemmagicka.pyrium_fireball": "Pyrium Fireball",
+  "modifier.golemmagicka.pyrium_fireball.desc": "Launch a fireball at the target; damage dealt and explosion radius scale with spell power. When below %s of max health, it fires a charged fireball with an explosion radius of %s; its damage dealt scales with attack damage",
+  "modifier.golemmagicka.pyrium_raise_hell": "Pyrium Raise Hell",
+  "modifier.golemmagicka.pyrium_raise_hell.desc": "Leap to perform a falling attack, dealing area damage on landing. Damage taken while leaping is reduced by %s. When below %s of max health, can chain up to %s leaps; the damage dealt and attack range increase with each leap"
 }

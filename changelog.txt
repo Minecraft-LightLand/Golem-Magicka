@@ -1,3 +1,8 @@
+0.2.2
+- Pyrium modifiers rework
+- slicing axe fix
+- fix compat with ModularGolems 2.7.10
+
 0.2.1
 - Golem can use enhance and heal spells even when there are no attack target
 - Golem switch to imbued weapon when using spell from the weapon
